@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parcours Homme, the men's program - Émilie Naturelle</title>
+<meta name="description" content="Test. Understand. Transform. An at-home program for men: mineral profile and saliva rhythms, decoded by a naturopath, with a lifestyle plan built on your data.">
+<script>
+  // React servi depuis le site lui-même plutôt que depuis unpkg.com
+  window.__resources = {
+    "https://unpkg.com/react@18.3.1/umd/react.production.min.js": "/vendor/react.production.min.js",
+    "https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js": "/vendor/react-dom.production.min.js"
+  };
+</script>
+<script src="/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <link rel="stylesheet" href="/ds/tokens/colors.css">
+  <link rel="stylesheet" href="/ds/tokens/typography.css">
+  <link rel="stylesheet" href="/ds/tokens/spacing.css">
+  <link rel="stylesheet" href="/ds/tokens/effects.css">
+  <link rel="stylesheet" href="/ds/base.css">
+  <link rel="stylesheet" href="/ds/styles.css">
+  <script src="/ds/_ds_bundle.js"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background: #08080a; overflow-x: hidden; }
+    a { color: var(--bone-100); }
+    a:hover { color: var(--ember-400); }
+    @keyframes ph-cue {
+      0% { transform: scaleY(0); transform-origin: top; }
+      45% { transform: scaleY(1); transform-origin: top; }
+      55% { transform: scaleY(1); transform-origin: bottom; }
+      100% { transform: scaleY(0); transform-origin: bottom; }
+    }
+  </style>
+  <template id="__bundler_thumbnail" data-bg-color="#08080a">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+      <rect width="200" height="200" fill="#08080a"></rect>
+      <text x="100" y="118" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="58" fill="#c4451c">PH</text>
+    </svg>
+  </template>
+</helmet>
+
+<div style="background: var(--surface-canvas); color: var(--text-primary); font-family: var(--font-body);">
+
+  <!-- ============ HERO ============ -->
+  <section data-screen-label="Hero" class="grain" style="position: relative; min-height: 100svh; display: flex; flex-direction: column; overflow: hidden;">
+
+    <div aria-hidden="true" id="heroBg" style="position: absolute; z-index: 1; right: clamp(16px, 4vw, 64px); bottom: clamp(24px, 6vh, 72px); display: flex; flex-direction: column; align-items: flex-end; gap: 4px; pointer-events: none;">
+      <span data-hero="" style="font-family: var(--font-mono); font-size: clamp(11px, 1.2vw, 13px); letter-spacing: 0.12em; color: var(--text-tertiary);">REG. <span style="text-decoration: line-through;">$777</span></span>
+      <span style="font-family: var(--font-display); font-size: clamp(160px, 26vw, 460px); line-height: 0.9; color: var(--ink-800); user-select: none;">599</span>
+      <span data-hero="" style="font-family: var(--font-mono); font-size: clamp(11px, 1.2vw, 13px); letter-spacing: 0.12em; color: var(--ember-400);">$599 · + TX</span>
+    </div>
+
+    <header style="position: relative; z-index: 3; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: clamp(18px, 3vw, 28px) clamp(20px, 5vw, 56px); border-bottom: 1px solid var(--border-subtle);">
+      <div style="display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap;">
+        <span style="font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-secondary);">Émilie Naturelle</span>
+        <span style="width: 24px; height: 1px; background: var(--border-strong); align-self: center;"></span>
+        <span style="font-family: var(--font-display); font-size: 17px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--bone-100);">Parcours Homme</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap;">
+        <nav aria-label="Langue / Language / Idioma" style="display: flex; gap: 8px; font-family: var(--font-mono); font-size: 13px;"><a href="/" hreflang="fr-CA" lang="fr-CA" title="Français" style="color: var(--text-tertiary); text-decoration: none; padding: 6px 4px;">FR</a><a href="/en/" hreflang="en" lang="en" title="English" aria-current="page" style="color: var(--ember-400); text-decoration: none; padding: 6px 4px;">EN</a><a href="/es/" hreflang="es" lang="es" title="Español" style="color: var(--text-tertiary); text-decoration: none; padding: 6px 4px;">ES</a></nav>
+        <span style="font-family: var(--font-mono); font-size: 13px; color: var(--ember-400); border: 1px solid var(--border-default); padding: 6px 12px; border-radius: var(--radius-sm); display: flex; align-items: baseline; gap: 8px; white-space: nowrap; flex-wrap: nowrap;"><span style="text-decoration: line-through; color: var(--text-tertiary);">$777</span><span>$599 + TX</span></span>
+      </div>
+    </header>
+
+    <div id="heroInner" style="position: relative; z-index: 2; flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 0 clamp(20px, 5vw, 56px) clamp(64px, 10vh, 120px);">
+      <div data-hero="" style="display: flex; align-items: center; gap: 14px; margin-bottom: clamp(20px, 3vh, 36px);">
+        <span style="font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-secondary);">What's going on inside, in numbers</span>
+      </div>
+      <h1 style="display: flex; flex-direction: column;">
+        <span style="display: block; overflow: hidden;"><span data-hero-line="" style="display: block; font-size: clamp(56px, 12.5vw, 172px); line-height: 1.02; color: var(--bone-100);">Test.</span></span>
+        <span style="display: block; overflow: hidden;"><span data-hero-line="" style="display: block; font-size: clamp(56px, 12.5vw, 172px); line-height: 1.02; color: var(--bone-100);">Understand.</span></span>
+        <span style="display: block; overflow: hidden;"><span data-hero-line="" style="display: block; font-size: clamp(56px, 12.5vw, 172px); line-height: 1.02; color: var(--ember-500);">Transform.</span></span>
+      </h1>
+      <p data-hero="" style="max-width: 560px; font-size: clamp(17px, 2vw, 21px); line-height: 1.6; color: var(--steel-300); margin-top: clamp(24px, 4vh, 40px);"><strong style="color: var(--bone-100); font-weight: 700;">Hormones, minerals, stress, energy - they all talk to each other inside your body.</strong> We look at how yours works, using your real data. Samples collected at home, no needles.</p>
+      <div data-hero="" style="display: flex; align-items: center; gap: 22px; flex-wrap: wrap; margin-top: clamp(28px, 4vh, 44px);">
+        <x-import component-from-global-scope="ParcoursHommesDesignSystem_b918b4.Button" variant="primary" size="lg" on-click="{{ goPrix }}" hint-size="auto,54px">START YOUR PROGRAM</x-import>
+        <button type="button" onClick="{{ goTests }}" style="background: transparent; border: none; padding: 0; cursor: pointer; font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.08em; color: var(--bone-100); border-bottom: 1px solid var(--border-strong); padding-bottom: 4px;">SEE THE TESTS</button>
+      </div>
+      <p data-hero="" style="font-family: var(--font-mono); font-size: 12px; color: var(--text-tertiary); margin-top: 16px;"><span style="text-decoration: line-through;">$777</span> $599 + tax · one-time payment · delivered to your door</p>
+    </div>
+
+    <div id="scrollCue" style="position: absolute; z-index: 2; bottom: 28px; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 10px; transition: opacity 0.4s ease;">
+      <span style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.18em; color: var(--text-tertiary);">SCROLL</span>
+      <span style="display: block; width: 1px; height: 44px; background: var(--ember-500); animation: ph-cue 1.8s ease-in-out infinite;"></span>
+    </div>
+  </section>
+
+  <!-- ============ 01 - CE QUE TON CORPS TE DIT (pinned) ============ -->
+  <div id="probWrap" data-screen-label="The problem" style="position: relative; padding: clamp(48px, 8vh, 88px) clamp(20px, 6vw, 96px) clamp(56px, 9vh, 96px);">
+    <div style="display: flex; flex-direction: column;">
+      <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: clamp(24px, 4vh, 48px);">
+        <div style="display: flex; align-items: center; gap: 14px;">
+          <span style="width: 40px; height: 1px; background: var(--border-strong);"></span>
+          <span style="font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-tertiary);">The problem</span>
+        </div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: clamp(10px, 1.8vh, 20px);">
+        <span data-line="" style="font-family: var(--font-display); text-transform: uppercase; line-height: 0.98; font-size: clamp(32px, 5.4vw, 74px); color: var(--ink-700); transition: color 0.22s ease, transform 0.22s ease;">A podcast told you to take magnesium.</span>
+        <span data-line="" style="font-family: var(--font-display); text-transform: uppercase; line-height: 0.98; font-size: clamp(32px, 5.4vw, 74px); color: var(--ink-700); transition: color 0.22s ease, transform 0.22s ease;">Another one said ashwagandha.</span>
+        <span data-line="" style="font-family: var(--font-display); text-transform: uppercase; line-height: 0.98; font-size: clamp(32px, 5.4vw, 74px); color: var(--ink-700); transition: color 0.22s ease, transform 0.22s ease;">A third one said to fast until noon.</span>
+        <span data-line="" style="font-family: var(--font-display); text-transform: uppercase; line-height: 0.98; font-size: clamp(32px, 5.4vw, 74px); color: var(--ink-700); transition: color 0.22s ease, transform 0.22s ease;">None of them looked at you.</span>
+        <span data-line="" data-line-final="" style="font-family: var(--font-display); text-transform: uppercase; line-height: 0.98; font-size: clamp(32px, 5.4vw, 74px); color: var(--ink-700); transition: color 0.22s ease, transform 0.22s ease; margin-top: clamp(16px, 3vh, 32px);">That's where this starts.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ GRILLE ÉCOSYSTÈME ============ -->
+  <section id="tests" data-screen-label="La réponse" style="padding: clamp(32px, 5vh, 56px) clamp(20px, 5vw, 56px) clamp(96px, 14vh, 160px); background: var(--surface-canvas);">
+    <div style="max-width: 1200px; margin: 0 auto;">
+
+      <div data-reveal="" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; border-top: 2px solid var(--border-strong); padding-top: 18px; margin-bottom: 24px;">
+        <div style="display: flex; align-items: center; gap: 14px;">
+          <span style="width: 40px; height: 1px; background: var(--border-strong);"></span>
+          <span style="font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-tertiary);">The answer</span>
+        </div>
+        <span style="font-family: var(--font-mono); font-size: 12px; color: var(--text-tertiary);">TESTS · LAB · PLAN</span>
+      </div>
+      <h2 data-reveal="" style="font-size: clamp(40px, 6.5vw, 92px); color: var(--bone-100); max-width: 900px;">The <span style="color: var(--ember-500);">Parcours Homme</span>.</h2>
+      <p data-reveal="" style="max-width: 680px; font-size: clamp(17px, 2vw, 21px); line-height: 1.55; color: var(--steel-300); margin-top: 24px;">Two tests, done at home and sent to the lab - your hormones, your minerals. You leave with a plan made for you, not another generic article.</p>
+
+      <!-- DIMENSIONS DE L'ÉCOSYSTÈME -->
+      <div data-reveal="" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); border-right: 1px solid var(--border-strong); border-bottom: 1px solid var(--border-strong); margin-top: clamp(40px, 6vh, 64px);">
+        <div style="display: grid; grid-template-rows: auto 1fr; gap: 16px; border-top: 1px solid var(--border-strong); border-left: 1px solid var(--border-strong); background: var(--surface-canvas); padding: clamp(24px, 3vw, 36px);">
+          <span style="font-family: var(--font-display); text-transform: uppercase; font-size: clamp(26px, 2.6vw, 40px); line-height: 1.05; color: var(--bone-100); overflow-wrap: break-word;">ENERGY</span>
+          <p style="color: var(--steel-300); line-height: 1.55; font-size: 16px;">You wake up wiped out, even after eight hours of sleep? One more coffee isn't the answer.</p>
+        </div>
+        <div style="display: grid; grid-template-rows: auto 1fr; gap: 16px; border-top: 1px solid var(--border-strong); border-left: 1px solid var(--border-strong); background: var(--surface-canvas); padding: clamp(24px, 3vw, 36px);">
+          <span style="font-family: var(--font-display); text-transform: uppercase; font-size: clamp(26px, 2.6vw, 40px); line-height: 1.05; color: var(--bone-100); overflow-wrap: break-word;">STRESS &amp; RECOVERY</span>
+          <p style="color: var(--steel-300); line-height: 1.55; font-size: 16px;">Are you just taking the hits, or are you actually recovering? Two different things.</p>
+        </div>
+        <div style="display: grid; grid-template-rows: auto 1fr; gap: 16px; border-top: 1px solid var(--border-strong); border-left: 1px solid var(--border-strong); background: var(--surface-canvas); padding: clamp(24px, 3vw, 36px);">
+          <span style="font-family: var(--font-display); text-transform: uppercase; font-size: clamp(26px, 2.6vw, 40px); line-height: 1.05; color: var(--bone-100); overflow-wrap: break-word;">DRIVE</span>
+          <p style="color: var(--steel-300); line-height: 1.55; font-size: 16px;">Libido, motivation, wanting to get out of bed - it's not just a matter of willpower.</p>
+        </div>
+        <div style="display: grid; grid-template-rows: auto 1fr; gap: 16px; border-top: 1px solid var(--border-strong); border-left: 1px solid var(--border-strong); background: var(--surface-canvas); padding: clamp(24px, 3vw, 36px);">
+          <span style="font-family: var(--font-display); text-transform: uppercase; font-size: clamp(26px, 2.6vw, 40px); line-height: 1.05; color: var(--bone-100); overflow-wrap: break-word;">PERFORMANCE</span>
+          <p style="color: var(--steel-300); line-height: 1.55; font-size: 16px;">You push hard in training. The question is whether your body is keeping up.</p>
+        </div>
+        <div style="grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: clamp(24px, 4vw, 64px); align-items: start; border-top: 1px solid var(--border-strong); border-left: 1px solid var(--border-strong); background: var(--ember-400); padding: clamp(28px, 4vw, 44px) clamp(24px, 3vw, 36px);">
+          <h3 style="font-size: clamp(28px, 3.2vw, 44px); line-height: 1.05; color: #08080a;">It's all one system.</h3>
+          <p style="color: rgba(8, 8, 10, 0.8); line-height: 1.55; font-size: 16px; max-width: 460px;">Your energy depends on your stress. Your stress depends on your recovery. Your drive follows all of that. And your performance shows whether the rest holds up. Émilie looks at the whole loop - not one number at a time.</p>
+        </div>
+      </div>
+
+      <p data-reveal="" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.7; color: var(--text-tertiary); margin-top: 20px;">MEASURED IN YOUR DATA - testosterone · estradiol · DHEA-S · morning cortisol · 19 minerals (≈ 3 months of trends)</p>
+      <p data-reveal="" style="max-width: 620px; font-family: var(--font-mono); font-size: 12px; line-height: 1.6; color: var(--text-tertiary); margin-top: 12px;">Educational observation tools that complement your medical follow-up - no diagnosis, no prescription. Section 31, Medical Act (Québec).</p>
+
+
+    </div>
+  </section>
+
+  <!-- ============ DÉROULEMENT ============ -->
+  <section data-screen-label="Process" style="padding: clamp(96px, 14vh, 160px) clamp(20px, 5vw, 56px); background: var(--surface-canvas);">
+    <div style="max-width: 1000px; margin: 0 auto;">
+      <div data-reveal="" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; border-top: 2px solid var(--border-strong); padding-top: 18px; margin-bottom: 24px;">
+        <div style="display: flex; align-items: center; gap: 14px;">
+          <span style="width: 40px; height: 1px; background: var(--border-strong);"></span>
+          <span style="font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-tertiary);">How it works</span>
+        </div>
+        <span style="font-family: var(--font-mono); font-size: 12px; color: var(--text-tertiary);">4 STEPS</span>
+      </div>
+      <h2 data-reveal="" style="font-size: clamp(40px, 6.5vw, 92px); color: var(--bone-100);">Four steps. Zero waiting rooms.</h2>
+
+      <div id="railWrap" style="position: relative; margin-top: clamp(48px, 8vh, 80px); padding-left: clamp(32px, 5vw, 56px);">
+        <div style="position: absolute; left: 9px; top: 8px; bottom: 8px; width: 2px; background: var(--ink-700);"></div>
+        <div id="railFill" style="position: absolute; left: 9px; top: 8px; width: 2px; height: 0%; max-height: calc(100% - 16px); background: var(--ember-500); transition: height 0.2s linear;"></div>
+
+        <div style="display: flex; flex-direction: column; gap: clamp(48px, 8vh, 72px);">
+          <div data-reveal="" style="display: flex; flex-direction: column; gap: 10px; position: relative;">
+            <span style="position: absolute; left: calc(-1 * clamp(32px, 5vw, 56px) + 3px); top: 6px; width: 14px; height: 14px; background: var(--surface-canvas); border: 2px solid var(--ember-500);"></span>
+            <span style="font-family: var(--font-mono); font-size: 13px; color: var(--ember-400);">ORDER</span>
+            <h3 style="font-size: clamp(26px, 3.4vw, 44px); color: var(--bone-100);">Order</h3>
+            <p style="max-width: 520px; color: var(--steel-300); line-height: 1.55;">You order online. The kits arrive at your door with instructions.</p>
+          </div>
+          <div data-reveal="" style="display: flex; flex-direction: column; gap: 10px; position: relative;">
+            <span style="position: absolute; left: calc(-1 * clamp(32px, 5vw, 56px) + 3px); top: 6px; width: 14px; height: 14px; background: var(--surface-canvas); border: 2px solid var(--ember-500);"></span>
+            <span style="font-family: var(--font-mono); font-size: 13px; color: var(--ember-400);">COLLECT</span>
+            <h3 style="font-size: clamp(26px, 3.4vw, 44px); color: var(--bone-100);">Collect</h3>
+            <p style="max-width: 520px; color: var(--steel-300); line-height: 1.55;">A bit of hair (or nail clippings) and a saliva sample in the morning, at home. No blood draw, no needles. You mail everything back.</p>
+          </div>
+          <div data-reveal="" style="display: flex; flex-direction: column; gap: 10px; position: relative;">
+            <span style="position: absolute; left: calc(-1 * clamp(32px, 5vw, 56px) + 3px); top: 6px; width: 14px; height: 14px; background: var(--surface-canvas); border: 2px solid var(--ember-500);"></span>
+            <span style="font-family: var(--font-mono); font-size: 13px; color: var(--ember-400);">LABORATORY</span>
+            <h3 style="font-size: clamp(26px, 3.4vw, 44px); color: var(--bone-100);">Lab processing</h3>
+            <p style="max-width: 520px; color: var(--steel-300); line-height: 1.55;">A specialized laboratory. Your samples become data.</p>
+          </div>
+          <div data-reveal="" style="display: flex; flex-direction: column; gap: 10px; position: relative;">
+            <span style="position: absolute; left: calc(-1 * clamp(32px, 5vw, 56px) + 3px); top: 6px; width: 14px; height: 14px; background: var(--ember-500); border: 2px solid var(--ember-500);"></span>
+            <span style="font-family: var(--font-mono); font-size: 13px; color: var(--ember-400);">APPLY</span>
+            <h3 style="font-size: clamp(26px, 3.4vw, 44px); color: var(--bone-100);">Apply</h3>
+            <p style="max-width: 520px; color: var(--steel-300); line-height: 1.55;">Émilie reads your data and sends you your results, explained, plus your plan. Ready to follow.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LE PROTOCOLE (paper break) ============ -->
+  <section data-screen-label="Deliverables" class="grain" style="background: var(--surface-paper); color: var(--text-on-paper); padding: clamp(96px, 14vh, 160px) clamp(20px, 5vw, 56px);">
+    <div style="max-width: 1200px; margin: 0 auto;">
+      <div data-reveal="" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; border-top: 2px solid var(--border-on-paper); padding-top: 18px; margin-bottom: 24px;">
+        <div style="display: flex; align-items: center; gap: 14px;">
+          <span style="width: 40px; height: 1px; background: var(--border-on-paper);"></span>
+          <span style="font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-on-paper-secondary);">What you get</span>
+        </div>
+        <span style="font-family: var(--font-mono); font-size: 12px; color: var(--text-on-paper-secondary);">4 DELIVERABLES</span>
+      </div>
+      <h2 data-reveal="" style="font-size: clamp(40px, 6.5vw, 92px); color: var(--ink-950); max-width: 980px;">Not a diagnosis. A game plan.</h2>
+      <p data-reveal="" style="max-width: 600px; color: var(--text-on-paper-secondary); font-size: 18px; line-height: 1.55; margin-top: 24px;">Your results come with a personalized lifestyle plan built on your data. Concrete, explained suggestions, not numbers to decode on your own.</p>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1px; background: var(--border-on-paper); border: 1px solid var(--border-on-paper); margin-top: clamp(48px, 8vh, 80px);">
+        <div data-reveal="" style="background: var(--surface-paper); padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 14px;">
+          <h3 style="font-size: clamp(22px, 2.2vw, 30px); color: var(--ink-950);">Your results, explained</h3>
+          <p style="color: var(--text-on-paper-secondary); line-height: 1.55;">Every marker decoded in plain language, with what deserves your attention.</p>
+        </div>
+        <div data-reveal="" data-reveal-delay="80" style="background: var(--surface-paper); padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 14px;">
+          <h3 style="font-size: clamp(22px, 2.2vw, 30px); color: var(--ink-950);">Your priorities, ranked</h3>
+          <p style="color: var(--text-on-paper-secondary); line-height: 1.55;">The lifestyle levers that matter most, in order.</p>
+        </div>
+        <div data-reveal="" data-reveal-delay="160" style="background: var(--surface-paper); padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 14px;">
+          <h3 style="font-size: clamp(22px, 2.2vw, 30px); color: var(--ink-950);">Concrete suggestions</h3>
+          <p style="color: var(--text-on-paper-secondary); line-height: 1.55;">Food, sleep, movement - clear suggestions to work in at your own pace.</p>
+        </div>
+        <div data-reveal="" data-reveal-delay="240" style="background: var(--surface-paper); padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 14px;">
+          <h3 style="font-size: clamp(22px, 2.2vw, 30px); color: var(--ink-950);">90-day benchmarks</h3>
+          <p style="color: var(--text-on-paper-secondary); line-height: 1.55;">Personal goals you can track to see how you progress.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ QUI EST DERRIÈRE ============ -->
+  <section data-screen-label="Émilie" style="padding: clamp(96px, 14vh, 160px) clamp(20px, 5vw, 56px); border-top: 1px solid var(--border-subtle);">
+    <div style="max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: clamp(40px, 6vw, 80px); align-items: center;">
+      <div data-reveal="" style="display: flex; justify-content: center;">
+        <img src="/images/emilie-gendron.jpg" alt="Émilie Gendron, naturopath" style="width: 100%; max-width: 380px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 22%; display: block; border: 1px solid var(--border-default); border-radius: 6px;">
+      </div>
+      <div data-reveal="" data-reveal-delay="120" style="display: flex; flex-direction: column; gap: 22px;">
+        <div style="display: flex; align-items: center; gap: 14px;">
+          <span style="width: 40px; height: 1px; background: var(--border-strong);"></span>
+          <span style="font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-tertiary);">The person behind it</span>
+        </div>
+        <h2 style="font-size: clamp(34px, 5vw, 64px); color: var(--bone-100);">Who reads your results</h2>
+        <p style="color: var(--steel-300); font-size: 18px; line-height: 1.6; max-width: 520px;">Émilie Gendron. Qualified naturopath since 2021. Former elite athlete - Canadian national handball team. She knows what it's like to push a body and track the data.</p>
+        <p style="color: var(--text-tertiary); line-height: 1.6; max-width: 520px;">Her belief, after years in the field: simplicity beats complicated protocols. She is the one who reads your data and builds your plan. Not an algorithm. A real person looking at your results.</p>
+        <span style="font-family: var(--font-display); font-size: clamp(30px, 4vw, 44px); color: var(--ember-500); margin-top: 8px;">Émilie</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRIX (registre) ============ -->
+  <section id="prix" data-screen-label="Price" style="padding: clamp(96px, 14vh, 160px) clamp(20px, 5vw, 56px); border-top: 1px solid var(--border-subtle);">
+    <div style="max-width: 1080px; margin: 0 auto;">
+      <div data-reveal="" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; border-top: 2px solid var(--border-strong); padding-top: 18px; margin-bottom: clamp(32px, 5vh, 56px);">
+        <div style="display: flex; align-items: center; gap: 14px;">
+          <span style="width: 40px; height: 1px; background: var(--border-strong);"></span>
+          <span style="font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-tertiary);">Pricing</span>
+        </div>
+        <span style="font-family: var(--font-mono); font-size: 12px; color: var(--text-tertiary);">ONE-TIME PAYMENT</span>
+      </div>
+
+      <div data-reveal="" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: clamp(32px, 5vw, 72px); align-items: start;">
+        <div style="display: flex; flex-direction: column; gap: 18px;">
+          <h2 style="font-size: clamp(36px, 5vw, 64px); color: var(--bone-100);">Parcours Homme</h2>
+          <div style="display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap;">
+            <span style="font-family: var(--font-mono); font-size: clamp(24px, 3vw, 34px); line-height: 1; color: var(--text-tertiary); text-decoration: line-through; text-decoration-color: var(--ember-500);">$777</span>
+            <span style="font-family: var(--font-display); font-size: clamp(64px, 9vw, 110px); line-height: 1; color: var(--bone-100);">$599</span>
+            <span style="font-family: var(--font-mono); font-size: 16px; color: var(--text-tertiary);">+ tax</span>
+          </div>
+          <p style="font-family: var(--font-mono); font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ember-400);">$599 - one-time payment</p>
+          <p style="color: var(--steel-300); line-height: 1.55;">Tests, results, plan.</p>
+          <p style="font-family: var(--font-mono); font-size: 13px; color: var(--text-tertiary);">No consultation. No subscription. No detours.</p>
+        </div>
+        <div style="display: flex; flex-direction: column;">
+          <div style="padding: 14px 0; border-top: 1px solid var(--border-subtle);"><span style="color: var(--text-primary);">Mineral collection kit (hair or nails)</span></div>
+          <div style="padding: 14px 0; border-top: 1px solid var(--border-subtle);"><span style="color: var(--text-primary);">Saliva collection kit (morning)</span></div>
+          <div style="padding: 14px 0; border-top: 1px solid var(--border-subtle);"><span style="color: var(--text-primary);">Lab processing of your samples included</span></div>
+          <div style="padding: 14px 0; border-top: 1px solid var(--border-subtle);"><span style="color: var(--text-primary);">Your dashboard - mineral profile and saliva markers, read together</span></div>
+          <div style="padding: 14px 0; border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);"><span style="color: var(--text-primary);">Personalized lifestyle plan with 90-day benchmarks</span></div>
+          <div style="margin-top: 24px;">
+            <x-import component-from-global-scope="ParcoursHommesDesignSystem_b918b4.Button" variant="primary" size="lg" full-width="{{ true }}" on-click="{{ fakeCheckout }}" hint-size="100%,54px">BOOK YOUR PROGRAM - $599</x-import>
+          </div>
+          <p style="font-family: var(--font-mono); font-size: 11px; color: var(--text-tertiary); line-height: 1.5; margin-top: 14px;">Educational observation tools. No diagnosis, no prescription, no treatment. Section 31, Medical Act (Québec).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section data-screen-label="FAQ" style="padding: 0 clamp(20px, 5vw, 56px) clamp(96px, 14vh, 160px);">
+    <div style="max-width: 760px; margin: 0 auto;">
+      <div data-reveal="" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; border-top: 2px solid var(--border-strong); padding-top: 18px; margin-bottom: 24px;">
+        <div style="display: flex; align-items: center; gap: 14px;">
+          <span style="width: 40px; height: 1px; background: var(--border-strong);"></span>
+          <span style="font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-tertiary);">Straight questions</span>
+        </div>
+        <span style="font-family: var(--font-mono); font-size: 12px; color: var(--text-tertiary);">5 ANSWERS</span>
+      </div>
+      <h2 data-reveal="" style="font-size: clamp(36px, 5vw, 64px); color: var(--bone-100); margin-bottom: clamp(32px, 5vh, 56px);">Straight answers.</h2>
+
+      <div data-reveal="" style="border-top: 1px solid var(--border-subtle); display: flex; flex-direction: column;">
+        <div data-faq="" style="border-bottom: 1px solid var(--border-subtle);">
+          <button type="button" onClick="{{ toggleFaq }}" style="display: flex; align-items: center; gap: 16px; width: 100%; background: transparent; border: none; text-align: left; padding: 22px 0; cursor: pointer;">
+            <span style="font-size: 17px; font-weight: 600; color: var(--bone-100); flex: 1;">How is this different from a blood test?</span>
+            <span data-faq-arrow="" style="font-family: var(--font-mono); font-size: 20px; color: var(--ember-400); transition: transform 0.3s ease; flex: 0 0 auto;">+</span>
+          </button>
+          <div data-faq-body="" style="max-height: 0; overflow: hidden; opacity: 0; transition: max-height 0.35s ease, opacity 0.35s ease;">
+            <p style="padding: 0 0 22px; color: var(--steel-300); line-height: 1.6; max-width: 640px;">Hair or nails reflect mineral trends over roughly three months. Saliva, collected in the morning, reflects your markers as your body starts its day. Two educational angles that complement blood work, not a replacement for it.</p>
+          </div>
+        </div>
+        <div data-faq="" style="border-bottom: 1px solid var(--border-subtle);">
+          <button type="button" onClick="{{ toggleFaq }}" style="display: flex; align-items: center; gap: 16px; width: 100%; background: transparent; border: none; text-align: left; padding: 22px 0; cursor: pointer;">
+            <span style="font-size: 17px; font-weight: 600; color: var(--bone-100); flex: 1;">Is this a medical diagnosis?</span>
+            <span data-faq-arrow="" style="font-family: var(--font-mono); font-size: 20px; color: var(--ember-400); transition: transform 0.3s ease; flex: 0 0 auto;">+</span>
+          </button>
+          <div data-faq-body="" style="max-height: 0; overflow: hidden; opacity: 0; transition: max-height 0.35s ease, opacity 0.35s ease;">
+            <p style="padding: 0 0 22px; color: var(--steel-300); line-height: 1.6; max-width: 640px;">No. These are educational observation tools. No diagnosis, no prescription. For any health concern, see your doctor.</p>
+          </div>
+        </div>
+        <div data-faq="" style="border-bottom: 1px solid var(--border-subtle);">
+          <button type="button" onClick="{{ toggleFaq }}" style="display: flex; align-items: center; gap: 16px; width: 100%; background: transparent; border: none; text-align: left; padding: 22px 0; cursor: pointer;">
+            <span style="font-size: 17px; font-weight: 600; color: var(--bone-100); flex: 1;">Is hair or nail testing reliable?</span>
+            <span data-faq-arrow="" style="font-family: var(--font-mono); font-size: 20px; color: var(--ember-400); transition: transform 0.3s ease; flex: 0 0 auto;">+</span>
+          </button>
+          <div data-faq-body="" style="max-height: 0; overflow: hidden; opacity: 0; transition: max-height 0.35s ease, opacity 0.35s ease;">
+            <p style="padding: 0 0 22px; color: var(--steel-300); line-height: 1.6; max-width: 640px;">Mineral analysis of hair and nails has long been used as a tool to observe your internal terrain. It gives an indication of trends, not a clinical measurement. We use it to draw out leads, cross-checked with the saliva test, never to hand down a verdict.</p>
+          </div>
+        </div>
+        <div data-faq="" style="border-bottom: 1px solid var(--border-subtle);">
+          <button type="button" onClick="{{ toggleFaq }}" style="display: flex; align-items: center; gap: 16px; width: 100%; background: transparent; border: none; text-align: left; padding: 22px 0; cursor: pointer;">
+            <span style="font-size: 17px; font-weight: 600; color: var(--bone-100); flex: 1;">Is there a consultation with Émilie?</span>
+            <span data-faq-arrow="" style="font-family: var(--font-mono); font-size: 20px; color: var(--ember-400); transition: transform 0.3s ease; flex: 0 0 auto;">+</span>
+          </button>
+          <div data-faq-body="" style="max-height: 0; overflow: hidden; opacity: 0; transition: max-height 0.35s ease, opacity 0.35s ease;">
+            <p style="padding: 0 0 22px; color: var(--steel-300); line-height: 1.6; max-width: 640px;">No. This program is tests + results + lifestyle plan. Émilie reads your data and builds your plan, but there is no meeting on the calendar. Everything you need to know is written in it, and you apply it at your own pace.</p>
+          </div>
+        </div>
+        <div data-faq="" style="border-bottom: 1px solid var(--border-subtle);">
+          <button type="button" onClick="{{ toggleFaq }}" style="display: flex; align-items: center; gap: 16px; width: 100%; background: transparent; border: none; text-align: left; padding: 22px 0; cursor: pointer;">
+            <span style="font-size: 17px; font-weight: 600; color: var(--bone-100); flex: 1;">How long until I get my results?</span>
+            <span data-faq-arrow="" style="font-family: var(--font-mono); font-size: 20px; color: var(--ember-400); transition: transform 0.3s ease; flex: 0 0 auto;">+</span>
+          </button>
+          <div data-faq-body="" style="max-height: 0; overflow: hidden; opacity: 0; transition: max-height 0.35s ease, opacity 0.35s ease;">
+            <p style="padding: 0 0 22px; color: var(--steel-300); line-height: 1.6; max-width: 640px;">A few weeks after the lab receives your samples. The exact timeline will be confirmed when you order.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINALE ============ -->
+  <section data-screen-label="Finale" class="grain" style="min-height: 90svh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: clamp(24px, 4vh, 40px); padding: clamp(96px, 14vh, 160px) clamp(20px, 5vw, 56px); background: {{ finaleBg }};">
+    <p data-reveal="" style="font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: {{ finaleSub }};">Parcours Homme - <span style="text-decoration: line-through;">$777</span> $599 + tax</p>
+    <h2 data-reveal="" style="font-size: clamp(52px, 10vw, 140px); color: var(--bone-50); display: flex; flex-direction: column;">
+      <span>Stop guessing.</span>
+      <span>Start by observing.</span>
+    </h2>
+    <div data-reveal="" data-reveal-delay="150">
+      <x-import component-from-global-scope="ParcoursHommesDesignSystem_b918b4.Button" variant="{{ finaleBtnVariant }}" size="lg" on-click="{{ fakeCheckout }}" hint-size="auto,54px">BOOK YOUR PROGRAM</x-import>
+    </div>
+  </section>
+
+  <!-- ============ DISCLAIMER ============ -->
+  <section data-screen-label="Disclaimer" style="padding: clamp(56px, 9vh, 96px) clamp(20px, 5vw, 56px); background: var(--surface-canvas);">
+    <div data-reveal="" style="max-width: 900px; margin: 0 auto; border-top: 2px solid var(--border-strong); padding-top: clamp(24px, 4vw, 40px);">
+      <p style="font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ember-400); margin-bottom: 16px;">08 - Disclaimer</p>
+      <p style="color: var(--steel-300); font-size: 15px; line-height: 1.7;">All content, tests and support in the Parcours Homme are intended solely to inform you and support your overall well-being through natural and educational approaches.</p>
+      <p style="color: var(--steel-300); font-size: 15px; line-height: 1.7; margin-top: 16px;">Émilie Gendron is not a physician and is not a member of the Collège des médecins du Québec. In accordance with section 31 of Québec's Medical Act (CQLR c. M-9), which reserves to physicians alone the right to diagnose any health deficiency, to prescribe medications or treatments, and to treat illness, nothing in this program constitutes a diagnosis, a prescription, a treatment or a therapeutic recommendation.</p>
+      <p style="color: var(--steel-300); font-size: 15px; line-height: 1.7; margin-top: 16px;">This information and these suggestions never replace the advice, diagnosis or treatment of a physician or qualified health professional. If you have persistent symptoms, see your doctor.</p>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer style="display: flex; align-items: center; justify-content: center; text-align: center; gap: 10px; flex-wrap: wrap; padding: 32px clamp(20px, 5vw, 56px); border-top: 1px solid var(--border-subtle); background: var(--ink-950); flex-direction: column;">
+    <div style="display: flex; align-items: center; justify-content: center; gap: 18px; flex-wrap: wrap;">
+      <span style="font-family: var(--font-display); font-size: 15px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--bone-100);">Émilie Naturelle - Parcours Homme</span>
+      <span style="width: 20px; height: 1px; background: var(--border-strong);"></span>
+      <span style="font-family: var(--font-mono); font-size: 12px; color: var(--text-tertiary);">TEST. UNDERSTAND. TRANSFORM.</span>
+    </div>
+    <span style="font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.04em; color: var(--text-tertiary);">Educational support · No diagnosis, no prescription · Sec. 31, Medical Act (QC)</span>
+  </footer>
+
+  <!-- ============ STICKY CTA ============ -->
+  <sc-if value="{{ stickyCta }}" hint-placeholder-val="{{ false }}">
+    <div id="stickyBar" style="position: fixed; z-index: 50; left: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px clamp(16px, 4vw, 32px); background: rgba(17, 17, 19, 0.96); border-top: 1px solid var(--border-default); transform: translateY(110%); transition: transform 0.4s cubic-bezier(0.2, 0.6, 0.2, 1);">
+      <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0;">
+        <span style="font-family: var(--font-mono); font-size: 13px; color: var(--bone-100); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">PARCOURS HOMME - <span style="text-decoration: line-through; color: var(--text-tertiary);">$777</span> $599 + TX</span>
+        <span style="font-family: var(--font-mono); font-size: 10px; color: var(--text-tertiary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Educational support · No diagnosis</span>
+      </div>
+      <x-import component-from-global-scope="ParcoursHommesDesignSystem_b918b4.Button" variant="primary" size="md" on-click="{{ goPrix }}" hint-size="auto,42px">BOOK</x-import>
+    </div>
+  </sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;stickyCta&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Conversion&quot;},
+  &quot;finale&quot;: {&quot;editor&quot;: &quot;enum&quot;, &quot;options&quot;: [&quot;ember&quot;, &quot;ink&quot;], &quot;default&quot;: &quot;ember&quot;, &quot;tsType&quot;: &quot;'ember' | 'ink'&quot;, &quot;section&quot;: &quot;Style&quot;}
+}">
+class Component extends DCLogic {
+  componentDidMount() {
+    this.cleanupFns = [];
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const $$ = (sel) => Array.from(document.querySelectorAll(sel));
+    const ease = 'cubic-bezier(0.2, 0.6, 0.2, 1)';
+
+    // --- Hero: composed line-mask entrance ---
+    if (!reduced) {
+      $$('[data-hero-line]').forEach((el, i) => {
+        el.style.transform = 'translateY(110%)';
+        el.style.transition = 'transform 1s ' + ease;
+        setTimeout(() => { el.style.transform = 'none'; }, 180 + i * 160);
+      });
+      $$('[data-hero]').forEach((el, i) => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.8s ' + ease + ', transform 0.8s ' + ease;
+        setTimeout(() => {
+          el.style.opacity = '1';
+          el.style.transform = 'none';
+        }, 620 + i * 110);
+      });
+    }
+
+    // --- Scroll reveals (short, dry) ---
+    const revealEls = $$('[data-reveal]');
+    if (!reduced) {
+      revealEls.forEach((el) => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(24px)';
+        el.style.transition = 'opacity 0.6s ' + ease + ', transform 0.6s ' + ease;
+        const d = el.getAttribute('data-reveal-delay');
+        if (d) el.style.transitionDelay = d + 'ms';
+      });
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((en) => {
+          if (en.isIntersecting) {
+            en.target.style.opacity = '1';
+            en.target.style.transform = 'none';
+            io.unobserve(en.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      revealEls.forEach((el) => io.observe(el));
+      this.cleanupFns.push(() => io.disconnect());
+    }
+
+    // --- Counters (dry pose + count) ---
+    const cio = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (!en.isIntersecting) return;
+        cio.unobserve(en.target);
+        const el = en.target;
+        const target = parseInt(el.getAttribute('data-count'), 10);
+        const suffix = el.getAttribute('data-suffix') || '';
+        if (reduced || !target) {
+          el.textContent = target + suffix;
+          return;
+        }
+        const t0 = performance.now();
+        const dur = 1200;
+        const tick = (t) => {
+          const p = Math.min(1, (t - t0) / dur);
+          const e = 1 - Math.pow(1 - p, 3);
+          el.textContent = Math.round(target * e) + suffix;
+          if (p < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+      });
+    }, { threshold: 0.6 });
+    $$('[data-count]').forEach((el) => cio.observe(el));
+    this.cleanupFns.push(() => cio.disconnect());
+
+    // --- Scroll loop: parallax, pinned lines, rail fill, sticky bar ---
+    const lines = $$('[data-line]');
+    let ticking = false;
+    const onScroll = () => {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => {
+        ticking = false;
+        const y = window.scrollY;
+        const vh = window.innerHeight;
+
+        const hero = document.getElementById('heroInner');
+        const heroBg = document.getElementById('heroBg');
+        if (hero && !reduced) {
+          hero.style.transform = 'translateY(' + y * 0.28 + 'px)';
+          hero.style.opacity = String(Math.max(0, 1 - y / (vh * 0.85)));
+        }
+        if (heroBg && !reduced) {
+          heroBg.style.transform = 'translateY(' + y * 0.12 + 'px)';
+        }
+        const cue = document.getElementById('scrollCue');
+        if (cue) cue.style.opacity = y > 60 ? '0' : '1';
+
+        const probWrap = document.getElementById('probWrap');
+        if (probWrap) {
+          const r = probWrap.getBoundingClientRect();
+          const p = Math.min(1, Math.max(0, (vh * 0.88 - r.top) / (r.height + vh * 0.25)));
+          const n = lines.length;
+          lines.forEach((el, i) => {
+            const on = p >= (i + 0.45) / (n + 0.6);
+            const isFinal = el.hasAttribute('data-line-final');
+            el.style.color = on ? (isFinal ? 'var(--ember-500)' : 'var(--bone-100)') : 'var(--ink-700)';
+          });
+          const pctEl = document.getElementById('probPct');
+          if (pctEl) pctEl.textContent = String(Math.round(p * 100)).padStart(2, '0') + ' %';
+        }
+
+        const railWrap = document.getElementById('railWrap');
+        const railFill = document.getElementById('railFill');
+        if (railWrap && railFill) {
+          const r = railWrap.getBoundingClientRect();
+          const p = Math.min(1, Math.max(0, (vh * 0.75 - r.top) / r.height));
+          railFill.style.height = p * 100 + '%';
+        }
+
+        const bar = document.getElementById('stickyBar');
+        if (bar) {
+          const prix = document.getElementById('prix');
+          let hide = y < vh * 0.9;
+          if (prix) {
+            const pr = prix.getBoundingClientRect();
+            if (pr.top < vh && pr.bottom > 0) hide = true;
+          }
+          const doc = document.documentElement;
+          if (y + vh > doc.scrollHeight - vh * 0.9) hide = true;
+          bar.style.transform = hide ? 'translateY(110%)' : 'translateY(0)';
+        }
+      });
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+    onScroll();
+    this.cleanupFns.push(() => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+    });
+  }
+
+  componentWillUnmount() {
+    (this.cleanupFns || []).forEach((f) => f());
+  }
+
+  renderVals() {
+    const scrollTo = (id) => () => {
+      const el = document.getElementById(id);
+      if (el) {
+        const top = el.getBoundingClientRect().top + window.scrollY;
+        window.scrollTo({ top: top, behavior: 'smooth' });
+      }
+    };
+    const finale = this.props.finale ?? 'ember';
+    return {
+      goPrix: scrollTo('prix'),
+      goTests: scrollTo('tests'),
+      fakeCheckout: () => { window.open('https://buy.stripe.com/6oUaEQaEw7W86HC0VA6kg05', '_blank'); },
+      toggleFaq: (e) => {
+        const item = e.currentTarget.closest('[data-faq]');
+        if (!item) return;
+        const body = item.querySelector('[data-faq-body]');
+        const arrow = item.querySelector('[data-faq-arrow]');
+        const open = body.style.maxHeight && body.style.maxHeight !== '0px';
+        if (open) {
+          body.style.maxHeight = '0px';
+          body.style.opacity = '0';
+          if (arrow) arrow.style.transform = 'none';
+        } else {
+          body.style.maxHeight = body.scrollHeight + 'px';
+          body.style.opacity = '1';
+          if (arrow) arrow.style.transform = 'rotate(45deg)';
+        }
+      },
+      stickyCta: this.props.stickyCta ?? true,
+      finaleBg: finale === 'ember' ? 'var(--ember-500)' : 'var(--ink-950)',
+      finaleSub: finale === 'ember' ? 'rgba(250, 247, 239, 0.75)' : 'var(--text-secondary)',
+      finaleBtnVariant: finale === 'ember' ? 'onPaper' : 'primary'
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -8,6 +8,7 @@ Page de vente du Parcours Hommes d'Émilie Naturelle, servie par un Worker Cloud
 |---|---|
 | `public/` | **Tout ce qui est en ligne.** C'est le seul dossier publié. |
 | `public/index.html` | La page (version 5). Le texte, les prix, le lien Stripe et la FAQ sont ici. |
+| `public/en/`, `public/es/` | Versions anglaise et espagnole (page et 404). Tout changement de texte ou de prix se répète dans les trois langues. |
 | `public/ds/` | Le système de design : couleurs, typographie, espacements, composants (bouton, etc.). |
 | `public/images/` | Photo d'Émilie et favicon. |
 | `public/vendor/` | React 18.3.1, servi depuis le site (plus de dépendance à unpkg.com). |
